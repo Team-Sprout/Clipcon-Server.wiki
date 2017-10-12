@@ -10,7 +10,7 @@
 ## ClipCon
 **ClipCon**은 **Global Clipboard** 에서 사용할 수 있는 클라이언트 어플리케이션의 이름입니다. 현재 본 프로젝트에서는 윈도우와 안드로이드에서 구동되는 어플리케이션을 개발하였습니다. ClipCon에 대한 자세한 내용은 다음을 참고하여 주시기 바랍니다.
 
-> 윈도우: [Windows ClipCon GitHub repository](https://github.com/team-sprout/clipcon-client)
+> 윈도우: [Windows ClipCon GitHub repository](https://github.com/team-sprout/clipcon-client)<br>
 >  안드로이드: [Android ClipCon GitHub repository](https://github.com/team-sprout/clipcon-AndroidClient)
 
 ## 구조
@@ -19,7 +19,7 @@
 
 <center><img name="global-clipboard-structure" src="https://www.evernote.com/shard/s480/sh/a71ae9a5-90b8-4f8c-ac1d-68edb07ec40a/2fc89c0c5be3e9fe/res/8a9857f2-60c3-4859-985a-3335abbe5d0b/GlobalClipboardArchitecture.png?resizeSmall&width=832" alt="alt text" width="70%" align="center"></center><br>
 
-<center>(그림 1) Global Clipboard 구조 개략</center>
+<center>(그림 1) Global Clipboard 구조 개략</center> {: align="center"}
 
 ## 특징
 * **계정 불필요**
