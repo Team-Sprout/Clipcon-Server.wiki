@@ -3,7 +3,8 @@
 구조의 데이터 전송 플랫폼입니다. 사용자는 클립보드를 이용한 복사, 붙여넣기 인터페이스와 이에 접근 가능한 단축키 (Ctrl C, Ctrl V)를 이용하여 다른 번거로운 과정 없이 간편하게 데이터를 주고 받을 수 있습니다. 따라서 다른 사용자가 복사한 데이터를 자신이 붙여넣는 것 처럼 사용할 수 있습니다. 클립보드를 이용하기 때문에 클립보드에 복사할 수 있는 모든 종류의 데이터(Text, Capture Image, File)를 전송할 수 있습니다.
 
 ## Global Clipboard Server
-**Global Clipboard** Server는 사용자들이 업로드한 데이터를 보관하고 사용자들은 이를 요청하여 내려받을 수 있습니다. 또한 서버의 변화를 알리기 위하여 사용자들에게 Push를 발송하는 역할을 합니다. ([구조](https://github.com/Team-Sprout/Clipcon-Server/wiki/Summury#clipcon를 참조).
+**Global Clipboard** Server는 사용자들이 업로드한 데이터를 보관하고 사용자들은 이를 요청하여 내려받을 수 있습니다. 또한 서버의 변화를 알리기 위하여 사용자들에게 Push를 발송하는 역할을 합니다. ([구조](https://github.com/Team-Sprout/Clipcon-Server/wiki/Summury#clipcon)
+ 참조).
 > Server:  [Global Clipboard Server GitHub repository](https://github.com/team-sprout/clipcon-Server)
 
 
