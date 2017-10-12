@@ -3,7 +3,7 @@
 구조의 데이터 전송 플랫폼입니다. 사용자는 클립보드를 이용한 복사, 붙여넣기 인터페이스와 이에 접근 가능한 단축키 (Ctrl C, Ctrl V)를 이용하여 다른 번거로운 과정 없이 간편하게 데이터를 주고 받을 수 있습니다. 따라서 다른 사용자가 복사한 데이터를 자신이 붙여넣는 것 처럼 사용할 수 있습니다. 클립보드를 이용하기 때문에 클립보드에 복사할 수 있는 모든 종류의 데이터(Text, Capture Image, File)를 전송할 수 있습니다.
 
 ## Global Clipboard Server
-**Global Clipboard** Server는 사용자들이 업로드한 데이터를 보관하고 사용자들은 이를 요청하여 내려받을 수 있습니다. 또한 서버의 변화를 알리기 위하여 사용자들에게 Push를 발송하는 역할을 합니다. ([구조]((https://github.com/Team-Sprout/Clipcon-Server/wiki/Home#구조)
+**Global Clipboard** Server는 사용자들이 업로드한 데이터를 보관하고 사용자들은 이를 요청하여 내려받을 수 있습니다. 또한 서버의 변화를 알리기 위하여 사용자들에게 Push를 발송하는 역할을 합니다.([구조](https://github.com/Team-Sprout/Clipcon-Server/wiki/Home#구조)
  참조)
 > Server:  [Global Clipboard Server GitHub repository](https://github.com/team-sprout/clipcon-Server)
 
@@ -16,6 +16,14 @@
 
 ## 구조
 사용자들은 '그룹'을 생성하고 생선된 그룹에 참여할 수 있습니다. '그룹'은 데이터를 공유하는 사용자들의 단위입니다. 같은 그룹에 속한 사용자들만 데이터를 주고 받을 수 있습니다.
+
+그룹에 소속된 사용자들은 다음과 같은 행위가 가능합니다.
+* 클립보드의 데이터(복사한 데이터)를 그룹에 공유
+* 그룹에 공유된 데이터를 다운로드하여 클립보드에 삽입
+
+이를 구현하기 위해 Apache Tomcat을 이용하여 파일을 업로드/다운로드 할 수 있는 웹 서버를 구현하였으며, 그룹 내 사용자들에게 그룹의 최신 상태를 알려주기 위하여 Push를 발송하는 기능을 구현하였습니다.
+
+또한 클라이언트에서는 클립보드에 접근할 수 있는 모듈과 키보드 메시지를 후킹할 수 있는 모듈을 만들어 클립보드의 변화가 있을 시 이를 감지하고, 알맞은 단축키를 입력 하면 클립보드의 내용을 추출하여 서버에 전송할 수 있도록 하였습니다.
 
 
 <img name="global-clipboard-structure" src="https://www.evernote.com/shard/s480/sh/a71ae9a5-90b8-4f8c-ac1d-68edb07ec40a/2fc89c0c5be3e9fe/res/8a9857f2-60c3-4859-985a-3335abbe5d0b/GlobalClipboardArchitecture.png?resizeSmall&width=832" alt="alt text" width="70%" align="center">
