@@ -14,11 +14,13 @@
 >  안드로이드: [Android ClipCon GitHub repository](https://github.com/team-sprout/clipcon-AndroidClient)
 
 ## 구조
-사용자들은 '그룹'을 생성하고 생선된 그룹에 참여할 수 있습니다. '그룹'은 데이터를 공유하는 사용자들의 단위입니다. 같은 그룹에 속한 사용자들만 데이터를 주고 받을 수 있습니다. 
+사용자들은 '그룹'을 생성하고 생선된 그룹에 참여할 수 있습니다. '그룹'은 데이터를 공유하는 사용자들의 단위입니다. 같은 그룹에 속한 사용자들만 데이터를 주고 받을 수 있습니다.
 
 
 <center><img name="global-clipboard-structure" src="https://www.evernote.com/shard/s480/sh/a71ae9a5-90b8-4f8c-ac1d-68edb07ec40a/2fc89c0c5be3e9fe/res/8a9857f2-60c3-4859-985a-3335abbe5d0b/GlobalClipboardArchitecture.png?resizeSmall&width=832" alt="alt text" width="70%" align="center"></center><br>
+
 <center>(그림 1) Global Clipboard 구조 개략</center>
+
 ## 특징
 * **계정 불필요**
   -  번거로운 가입, 로그인 절차가 없습니다.
